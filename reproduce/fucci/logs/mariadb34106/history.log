@@ -1,0 +1,33 @@
+[
+  {
+    "obs": [
+      {
+        "op": "insert",
+        "stmt": "INSERT INTO t(a) VALUES (2);",
+        "query_result": []
+      },
+      {
+        "op": "insert",
+        "stmt": "INSERT INTO t(a) VALUES (1);",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "select",
+        "stmt": "SELECT a FROM t;",
+        "query_result": [
+          {
+            "a": 2
+          }
+        ]
+      }
+    ],
+    "success": true,
+    "session_id": 2
+  }
+]

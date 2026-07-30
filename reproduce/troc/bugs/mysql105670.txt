@@ -1,0 +1,23 @@
+Description:
+Under REPEATABLE-READ isolation level, if two transactions concurrently delete the same row, the transaction that deletes later can also see the deleted record. 
+
+I do not assure whether this is a duplicate of 
+
+https://bugs.mysql.com/bug.php?id=104986
+
+Sorry to interrupt if it is...
+
+How to repeat:
+/* init */ drop table if exists t;
+/* init */ create table t(a int primary key, b int);
+/* init */ insert into t values (1, 1), (2, 2);
+
+/* s1 */ begin;
+/* s1 */ select * from t; -- [(1, 1), (2, 2)]
+/* s2 */ begin;
+/* s2 */ delete from t where a = 1;
+/* s2 */ commit;
+/* s1 */ select * from t; -- [(1, 1), (2, 2)]
+/* s1 */ delete from t where a = 1 or a = 2;
+/* s1 */ select * from t;  -- [(1, 1)]
+/* s1 */ commit;

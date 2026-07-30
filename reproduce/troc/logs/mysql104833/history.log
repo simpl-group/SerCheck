@@ -1,0 +1,24 @@
+[
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "UPDATE t SET a = 10;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "UPDATE t SET b = 20 WHERE a <> 0;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 2
+  }
+]

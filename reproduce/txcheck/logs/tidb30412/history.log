@@ -1,0 +1,29 @@
+[
+  {
+    "obs": [
+      {
+        "op": "delete",
+        "stmt": "delete from t_xkzvqb;",
+        "query_result": []
+      },
+      {
+        "op": "insert",
+        "stmt": "insert into t_rxrf9c values (41, case when EXISTS ( select distinct ref_0.c2 as c2 from t_f32hfd as ref_0 ) then 1 else 0 end , 74.4, 31);",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "select",
+        "stmt": "select * from t_rxrf9c;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+]

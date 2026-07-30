@@ -1,0 +1,62 @@
+[
+  {
+    "obs": [
+      {
+        "op": "delete",
+        "stmt": "delete from t where a = 1;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 2
+  },
+  {
+    "obs": [
+      {
+        "op": "select",
+        "stmt": "select * from t;",
+        "query_result": [
+          {
+            "a": 1,
+            "b": 1
+          },
+          {
+            "a": 2,
+            "b": 2
+          }
+        ]
+      },
+      {
+        "op": "select",
+        "stmt": "select * from t;",
+        "query_result": [
+          {
+            "a": 1,
+            "b": 1
+          },
+          {
+            "a": 2,
+            "b": 2
+          }
+        ]
+      },
+      {
+        "op": "delete",
+        "stmt": "delete from t where a = 1 or a = 2;",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "select * from t;",
+        "query_result": [
+          {
+            "a": 1,
+            "b": 1
+          }
+        ]
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+]

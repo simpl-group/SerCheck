@@ -1,0 +1,18 @@
+[
+  {
+    "obs": [
+      {
+        "op": "delete",
+        "stmt": "delete from t_xa9msd;",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "select * from t_xa9msd as ref_0 where (63 & 72) - case when ref_0.wkey is NULL then 66 else 100 end > 88;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+]

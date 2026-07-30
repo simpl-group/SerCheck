@@ -1,0 +1,49 @@
+[
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "UPDATE t SET b=3;",
+        "query_result": []
+      },
+      {
+        "op": "update",
+        "stmt": "UPDATE t SET a=1;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "UPDATE t SET b=2 WHERE a <> 0;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 2
+  },
+  {
+    "obs": [
+      {
+        "op": "select",
+        "stmt": "SELECT a, b FROM t;",
+        "query_result": [
+          {
+            "a": 1,
+            "b": 3
+          },
+          {
+            "a": 1,
+            "b": 2
+          }
+        ]
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+]

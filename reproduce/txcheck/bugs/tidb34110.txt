@@ -1,0 +1,121 @@
+ROLLBACK transaction affects the result of COMMIT transaction in TiDB (with TiKV) #34110
+
+## Bug Report
+
+Please answer these questions before submitting your issue. Thanks!
+
+### 1. Minimal reproduce step (Required)
+
+**Setup the environment:**
+
+```
+tiup playground --db 2 --pd 3 --kv 3 --db.binpath /path/to/latest/tidb-server &
+mysql -h "127.0.0.1" -u root -P 4000 -D testdb < mysql_bk.sql
+```
+
+_mysql_bk.sql:_ 
+[mysql_bk.txt](https://github.com/pingcap/tidb/files/8515322/mysql_bk.txt)
+
+**Testcase 1**
+```
+// setup two connection, conn_0 and conn_1
+conn_0> mysql -h "127.0.0.1" -u root -P 4000 -D testdb
+conn_1> mysql -h "127.0.0.1" -u root -P 4000 -D testdb
+
+conn_1> BEGIN OPTIMISTIC;
+conn_0> BEGIN OPTIMISTIC;
+conn_1> insert into t_zcfqb (wkey, pkey, c_dl_pmd, c_avevqc, c_sqqbbd, c_2wz8nc, c_qyxu0, c_slu2bd) values
+          (182, 264000, null, 'biiumc', null, 'dwzl6d', 93.90, null);
+conn_0> insert into t_zcfqb (wkey, c_rvm_p, c_avevqc, c_ywxlqb, c_sqqbbd, c_2wz8nc, c_qyxu0, c_ph8nh)
+          select
+              121 as c0,
+              ref_0.c_h1m_zb as c1,
+              ref_0.c_gsbzrd as c2,
+              ref_0.c_hdnifc as c3,
+              (select wkey from t_nvues order by wkey limit 1 offset 5)
+                 as c4,
+              ref_0.c_h1m_zb as c5,
+              ref_0.c_hdnifc as c6,
+              ref_0.c_h1m_zb as c7
+            from
+              t_nvues as ref_0
+            where (0 <> 0)
+              or (ref_0.wkey is not NULL);
+conn_0> select pkey from t_zcfqb where wkey = 121;
+conn_1> ROLLBACK;
+conn_0> COMMIT;
+```
+
+**Testcase 2**
+```
+conn_0> mysql -h "127.0.0.1" -u root -P 4000 -D testdb
+
+conn_0> BEGIN OPTIMISTIC;
+conn_0> insert into t_zcfqb (wkey, c_rvm_p, c_avevqc, c_ywxlqb, c_sqqbbd, c_2wz8nc, c_qyxu0, c_ph8nh)
+          select
+              121 as c0,
+              ref_0.c_h1m_zb as c1,
+              ref_0.c_gsbzrd as c2,
+              ref_0.c_hdnifc as c3,
+              (select wkey from t_nvues order by wkey limit 1 offset 5)
+                 as c4,
+              ref_0.c_h1m_zb as c5,
+              ref_0.c_hdnifc as c6,
+              ref_0.c_h1m_zb as c7
+            from
+              t_nvues as ref_0
+            where (0 <> 0)
+              or (ref_0.wkey is not NULL);
+conn_0> select pkey from t_zcfqb where wkey = 121;
+conn_0> COMMIT;
+```
+
+### 2. What did you expect to see? (Required)
+
+The result of SELECT statements of conn_0 in Testcase 1 and Testcase 2 are same. 
+
+### 3. What did you see instead (Required)
+
+**Output of SELECT statement in Testcase 1**
+```
++--------+
+| pkey   |
++--------+
+| 264001 |
+| 264002 |
+| 264003 |
+|   ...  |
+| 264049 |
++--------+
+49 rows in set (0.00 sec)
+```
+
+**Output of SELECT statement in Testcase 2**
+```
++-------+
+| pkey  |
++-------+
+| 77001 |
+| 77002 |
+| 77003 |
+|  ...  |
+| 77049 |
++-------+
+49 rows in set (0.01 sec)
+```
+
+Their results are different.
+
+### 4. What is your TiDB version? (Required)
+
+```
+Release Version: v6.1.0-alpha-173-g32b9c1477
+Edition: Community
+Git Commit Hash: 32b9c14779c2a7dd73003667d81bb42f67a33385
+Git Branch: master
+UTC Build Time: 2022-04-11 17:53:15
+GoVersion: go1.18
+Race Enabled: false
+TiKV Min Version: v3.0.0-60965b006877ca7234adaced7890d7b029ed1306
+Check Table Before Drop: false
+```

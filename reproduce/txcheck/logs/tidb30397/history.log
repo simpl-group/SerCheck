@@ -1,0 +1,18 @@
+[
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "update t_berydd set c_cdqetd = t_berydd.c_ioru4c;",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "select count(c_mp6ko) from t_berydd;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+]

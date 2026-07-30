@@ -1,0 +1,536 @@
+{
+  "t_5mspyb": [
+    {
+      "wkey": 1,
+      "pkey": 11000,
+      "c_dugmmc": null,
+      "c_q0rdv": "ff4_db",
+      "c_0bhxq": null,
+      "c_qpz_v": "fiubu",
+      "c_rgl8pc": 69.66,
+      "c_yisj0d": null,
+      "c_n9hfnb": "fqjfyd"
+    },
+    {
+      "wkey": 1,
+      "pkey": 12000,
+      "c_dugmmc": null,
+      "c_q0rdv": "xyaxtc",
+      "c_0bhxq": null,
+      "c_qpz_v": "zv78g",
+      "c_rgl8pc": 63.16,
+      "c_yisj0d": null,
+      "c_n9hfnb": "kfvyzc"
+    },
+    {
+      "wkey": 1,
+      "pkey": 13000,
+      "c_dugmmc": null,
+      "c_q0rdv": "eam_y",
+      "c_0bhxq": null,
+      "c_qpz_v": "pa81sb",
+      "c_rgl8pc": null,
+      "c_yisj0d": null,
+      "c_n9hfnb": "rdqfbc"
+    },
+    {
+      "wkey": 1,
+      "pkey": 14000,
+      "c_dugmmc": null,
+      "c_q0rdv": "qe4lbc",
+      "c_0bhxq": null,
+      "c_qpz_v": "_h7coc",
+      "c_rgl8pc": 23.65,
+      "c_yisj0d": null,
+      "c_n9hfnb": "kvmyzb"
+    },
+    {
+      "wkey": 3,
+      "pkey": 22000,
+      "c_dugmmc": null,
+      "c_q0rdv": "o_bph",
+      "c_0bhxq": null,
+      "c_qpz_v": "lec_mc",
+      "c_rgl8pc": 52.63,
+      "c_yisj0d": null,
+      "c_n9hfnb": "sj6g0b"
+    },
+    {
+      "wkey": 3,
+      "pkey": 23000,
+      "c_dugmmc": null,
+      "c_q0rdv": "yflbgb",
+      "c_0bhxq": null,
+      "c_qpz_v": "hwpnkb",
+      "c_rgl8pc": 25.2,
+      "c_yisj0d": null,
+      "c_n9hfnb": "koqxsc"
+    },
+    {
+      "wkey": 3,
+      "pkey": 24000,
+      "c_dugmmc": null,
+      "c_q0rdv": "4rbcnc",
+      "c_0bhxq": null,
+      "c_qpz_v": null,
+      "c_rgl8pc": 8.68,
+      "c_yisj0d": null,
+      "c_n9hfnb": null
+    },
+    {
+      "wkey": 5,
+      "pkey": 28000,
+      "c_dugmmc": null,
+      "c_q0rdv": "xqyfad",
+      "c_0bhxq": null,
+      "c_qpz_v": "npprs",
+      "c_rgl8pc": 39.47,
+      "c_yisj0d": null,
+      "c_n9hfnb": "g3ouc"
+    },
+    {
+      "wkey": 5,
+      "pkey": 29000,
+      "c_dugmmc": null,
+      "c_q0rdv": null,
+      "c_0bhxq": null,
+      "c_qpz_v": "xanh8c",
+      "c_rgl8pc": null,
+      "c_yisj0d": null,
+      "c_n9hfnb": "8tvcwc"
+    },
+    {
+      "wkey": 5,
+      "pkey": 30000,
+      "c_dugmmc": null,
+      "c_q0rdv": "fuxhk",
+      "c_0bhxq": null,
+      "c_qpz_v": "ynm36d",
+      "c_rgl8pc": 69.1,
+      "c_yisj0d": null,
+      "c_n9hfnb": "7begec"
+    },
+    {
+      "wkey": 5,
+      "pkey": 31000,
+      "c_dugmmc": null,
+      "c_q0rdv": "hcz2nb",
+      "c_0bhxq": null,
+      "c_qpz_v": "spqrgd",
+      "c_rgl8pc": 38.89,
+      "c_yisj0d": null,
+      "c_n9hfnb": "fw7brb"
+    },
+    {
+      "wkey": 5,
+      "pkey": 32000,
+      "c_dugmmc": null,
+      "c_q0rdv": "v6ubic",
+      "c_0bhxq": null,
+      "c_qpz_v": "nxm_cd",
+      "c_rgl8pc": 63.42,
+      "c_yisj0d": null,
+      "c_n9hfnb": "5cuirc"
+    },
+    {
+      "wkey": 6,
+      "pkey": 33000,
+      "c_dugmmc": null,
+      "c_q0rdv": null,
+      "c_0bhxq": null,
+      "c_qpz_v": "yutwnc",
+      "c_rgl8pc": 44.12,
+      "c_yisj0d": null,
+      "c_n9hfnb": "gsxe6"
+    },
+    {
+      "wkey": 6,
+      "pkey": 34000,
+      "c_dugmmc": null,
+      "c_q0rdv": null,
+      "c_0bhxq": null,
+      "c_qpz_v": "5gxiib",
+      "c_rgl8pc": 64.24,
+      "c_yisj0d": null,
+      "c_n9hfnb": "dpyq5c"
+    },
+    {
+      "wkey": 6,
+      "pkey": 35000,
+      "c_dugmmc": null,
+      "c_q0rdv": null,
+      "c_0bhxq": null,
+      "c_qpz_v": "zppxbc",
+      "c_rgl8pc": 68.3,
+      "c_yisj0d": null,
+      "c_n9hfnb": "jpdlxd"
+    },
+    {
+      "wkey": 6,
+      "pkey": 36000,
+      "c_dugmmc": null,
+      "c_q0rdv": null,
+      "c_0bhxq": null,
+      "c_qpz_v": "cdzlfb",
+      "c_rgl8pc": 74.24,
+      "c_yisj0d": null,
+      "c_n9hfnb": "9ajvec"
+    },
+    {
+      "wkey": 8,
+      "pkey": 43000,
+      "c_dugmmc": null,
+      "c_q0rdv": "yosmf",
+      "c_0bhxq": null,
+      "c_qpz_v": "ksmihd",
+      "c_rgl8pc": null,
+      "c_yisj0d": null,
+      "c_n9hfnb": "cormd"
+    },
+    {
+      "wkey": 8,
+      "pkey": 44000,
+      "c_dugmmc": null,
+      "c_q0rdv": "5sohwb",
+      "c_0bhxq": null,
+      "c_qpz_v": "zlv6bc",
+      "c_rgl8pc": 12.46,
+      "c_yisj0d": null,
+      "c_n9hfnb": null
+    },
+    {
+      "wkey": 8,
+      "pkey": 45000,
+      "c_dugmmc": null,
+      "c_q0rdv": "r_3m9c",
+      "c_0bhxq": null,
+      "c_qpz_v": "ggodad",
+      "c_rgl8pc": 90.89,
+      "c_yisj0d": null,
+      "c_n9hfnb": null
+    },
+    {
+      "wkey": 8,
+      "pkey": 46000,
+      "c_dugmmc": null,
+      "c_q0rdv": "lnsdr",
+      "c_0bhxq": null,
+      "c_qpz_v": "sxqybd",
+      "c_rgl8pc": 78.84,
+      "c_yisj0d": null,
+      "c_n9hfnb": "eylied"
+    },
+    {
+      "wkey": 8,
+      "pkey": 47000,
+      "c_dugmmc": null,
+      "c_q0rdv": "2my8qd",
+      "c_0bhxq": null,
+      "c_qpz_v": "iuokj",
+      "c_rgl8pc": 84.9,
+      "c_yisj0d": null,
+      "c_n9hfnb": "pl9czd"
+    },
+    {
+      "wkey": 9,
+      "pkey": 48000,
+      "c_dugmmc": null,
+      "c_q0rdv": "fpexk",
+      "c_0bhxq": null,
+      "c_qpz_v": "r3xngb",
+      "c_rgl8pc": 83.51,
+      "c_yisj0d": null,
+      "c_n9hfnb": "lkierc"
+    },
+    {
+      "wkey": 9,
+      "pkey": 49000,
+      "c_dugmmc": null,
+      "c_q0rdv": "crbnt",
+      "c_0bhxq": null,
+      "c_qpz_v": "hpamu",
+      "c_rgl8pc": 2147483648.1,
+      "c_yisj0d": null,
+      "c_n9hfnb": "rurs7b"
+    },
+    {
+      "wkey": 9,
+      "pkey": 50000,
+      "c_dugmmc": null,
+      "c_q0rdv": "g3nkvd",
+      "c_0bhxq": null,
+      "c_qpz_v": "urkf8b",
+      "c_rgl8pc": 34.67,
+      "c_yisj0d": null,
+      "c_n9hfnb": "qjacz"
+    },
+    {
+      "wkey": 9,
+      "pkey": 51000,
+      "c_dugmmc": null,
+      "c_q0rdv": "1g5rqc",
+      "c_0bhxq": null,
+      "c_qpz_v": "yp1swd",
+      "c_rgl8pc": 89.37,
+      "c_yisj0d": null,
+      "c_n9hfnb": "d9yp3c"
+    },
+    {
+      "wkey": 9,
+      "pkey": 52000,
+      "c_dugmmc": null,
+      "c_q0rdv": null,
+      "c_0bhxq": null,
+      "c_qpz_v": null,
+      "c_rgl8pc": null,
+      "c_yisj0d": null,
+      "c_n9hfnb": "2lpdu"
+    },
+    {
+      "wkey": 9,
+      "pkey": 53000,
+      "c_dugmmc": null,
+      "c_q0rdv": "fsk1pd",
+      "c_0bhxq": null,
+      "c_qpz_v": "x11ald",
+      "c_rgl8pc": 83.6,
+      "c_yisj0d": null,
+      "c_n9hfnb": "nc8uvb"
+    },
+    {
+      "wkey": 10,
+      "pkey": 54000,
+      "c_dugmmc": null,
+      "c_q0rdv": "qkdfi",
+      "c_0bhxq": null,
+      "c_qpz_v": null,
+      "c_rgl8pc": 70.64,
+      "c_yisj0d": null,
+      "c_n9hfnb": "vfi7s"
+    },
+    {
+      "wkey": 10,
+      "pkey": 55000,
+      "c_dugmmc": null,
+      "c_q0rdv": "t0lod",
+      "c_0bhxq": null,
+      "c_qpz_v": null,
+      "c_rgl8pc": 92.86,
+      "c_yisj0d": null,
+      "c_n9hfnb": "hqjp6b"
+    },
+    {
+      "wkey": 10,
+      "pkey": 56000,
+      "c_dugmmc": null,
+      "c_q0rdv": "dhxfld",
+      "c_0bhxq": null,
+      "c_qpz_v": null,
+      "c_rgl8pc": 43.36,
+      "c_yisj0d": null,
+      "c_n9hfnb": "rriqkb"
+    },
+    {
+      "wkey": 10,
+      "pkey": 57000,
+      "c_dugmmc": null,
+      "c_q0rdv": "nhirq",
+      "c_0bhxq": null,
+      "c_qpz_v": null,
+      "c_rgl8pc": 23.98,
+      "c_yisj0d": null,
+      "c_n9hfnb": "q4vt1d"
+    },
+    {
+      "wkey": 10,
+      "pkey": 58000,
+      "c_dugmmc": null,
+      "c_q0rdv": "hehajb",
+      "c_0bhxq": null,
+      "c_qpz_v": null,
+      "c_rgl8pc": 15.84,
+      "c_yisj0d": null,
+      "c_n9hfnb": "_skjxc"
+    },
+    {
+      "wkey": 10,
+      "pkey": 59000,
+      "c_dugmmc": null,
+      "c_q0rdv": null,
+      "c_0bhxq": null,
+      "c_qpz_v": null,
+      "c_rgl8pc": 1.2,
+      "c_yisj0d": null,
+      "c_n9hfnb": null
+    },
+    {
+      "wkey": 10,
+      "pkey": 60000,
+      "c_dugmmc": null,
+      "c_q0rdv": null,
+      "c_0bhxq": null,
+      "c_qpz_v": null,
+      "c_rgl8pc": 12.63,
+      "c_yisj0d": null,
+      "c_n9hfnb": "06oajd"
+    },
+    {
+      "wkey": 10,
+      "pkey": 61000,
+      "c_dugmmc": null,
+      "c_q0rdv": "doev1c",
+      "c_0bhxq": null,
+      "c_qpz_v": null,
+      "c_rgl8pc": 59.2,
+      "c_yisj0d": null,
+      "c_n9hfnb": "i_y4cc"
+    }
+  ],
+  "t_vwvgdc": [
+    {
+      "wkey": 2,
+      "pkey": 15000,
+      "c_rdsfbc": 61.75
+    },
+    {
+      "wkey": 2,
+      "pkey": 16000,
+      "c_rdsfbc": null
+    },
+    {
+      "wkey": 2,
+      "pkey": 17000,
+      "c_rdsfbc": 95.36
+    },
+    {
+      "wkey": 2,
+      "pkey": 18000,
+      "c_rdsfbc": 53.71
+    },
+    {
+      "wkey": 2,
+      "pkey": 19000,
+      "c_rdsfbc": 10.16
+    },
+    {
+      "wkey": 2,
+      "pkey": 20000,
+      "c_rdsfbc": 16.55
+    },
+    {
+      "wkey": 2,
+      "pkey": 21000,
+      "c_rdsfbc": 35.24
+    },
+    {
+      "wkey": 4,
+      "pkey": 25000,
+      "c_rdsfbc": 27.73
+    },
+    {
+      "wkey": 4,
+      "pkey": 26000,
+      "c_rdsfbc": 95.33
+    },
+    {
+      "wkey": 4,
+      "pkey": 27000,
+      "c_rdsfbc": 37.1
+    },
+    {
+      "wkey": 7,
+      "pkey": 37000,
+      "c_rdsfbc": null
+    },
+    {
+      "wkey": 7,
+      "pkey": 38000,
+      "c_rdsfbc": null
+    },
+    {
+      "wkey": 7,
+      "pkey": 39000,
+      "c_rdsfbc": null
+    },
+    {
+      "wkey": 7,
+      "pkey": 40000,
+      "c_rdsfbc": null
+    },
+    {
+      "wkey": 7,
+      "pkey": 41000,
+      "c_rdsfbc": null
+    },
+    {
+      "wkey": 7,
+      "pkey": 42000,
+      "c_rdsfbc": null
+    },
+    {
+      "wkey": 11,
+      "pkey": 62000,
+      "c_rdsfbc": 14.7
+    },
+    {
+      "wkey": 11,
+      "pkey": 63000,
+      "c_rdsfbc": 32.35
+    },
+    {
+      "wkey": 11,
+      "pkey": 64000,
+      "c_rdsfbc": 11.35
+    },
+    {
+      "wkey": 11,
+      "pkey": 65000,
+      "c_rdsfbc": 36.43
+    },
+    {
+      "wkey": 11,
+      "pkey": 66000,
+      "c_rdsfbc": 49.99
+    },
+    {
+      "wkey": 11,
+      "pkey": 67000,
+      "c_rdsfbc": 48.52
+    },
+    {
+      "wkey": 12,
+      "pkey": 68000,
+      "c_rdsfbc": 55.13
+    },
+    {
+      "wkey": 12,
+      "pkey": 69000,
+      "c_rdsfbc": 42.28
+    },
+    {
+      "wkey": 12,
+      "pkey": 70000,
+      "c_rdsfbc": 79.2
+    },
+    {
+      "wkey": 12,
+      "pkey": 71000,
+      "c_rdsfbc": 20.69
+    },
+    {
+      "wkey": 12,
+      "pkey": 72000,
+      "c_rdsfbc": 12.85
+    },
+    {
+      "wkey": 12,
+      "pkey": 73000,
+      "c_rdsfbc": 62.39
+    },
+    {
+      "wkey": 12,
+      "pkey": 74000,
+      "c_rdsfbc": 87.72
+    }
+  ]
+}

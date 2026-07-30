@@ -1,0 +1,17 @@
+[package]
+name = "verifier_rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sqlparser = "0.59.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"
+ordered-float = "3"
+clap = { version = "4.5.51", features = ["derive"] }
+prettytable = { package = "prettytable-rs", version = "0.10" }
+
+[dev-dependencies]
+history_converter = { path = "../history_converter" }
+postgres = "0.19"

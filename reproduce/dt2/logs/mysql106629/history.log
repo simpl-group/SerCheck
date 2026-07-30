@@ -1,0 +1,39 @@
+[
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "UPDATE t SET c1 = 5, c2 = 5;",
+        "query_result": []
+      },
+      {
+        "op": "update",
+        "stmt": "UPDATE t SET c1 = 3;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "delete",
+        "stmt": "DELETE FROM t;",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "SELECT c1, c2 FROM t;",
+        "query_result": [
+          {
+            "c1": 3,
+            "c2": 5
+          }
+        ]
+      }
+    ],
+    "success": true,
+    "session_id": 2
+  }
+]

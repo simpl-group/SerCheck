@@ -1,0 +1,34 @@
+[
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "UPDATE t SET c1 = 2, c2 = 2;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "delete",
+        "stmt": "DELETE FROM t;",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "SELECT c1, c2 FROM t;",
+        "query_result": [
+          {
+            "c1": 1,
+            "c2": 1
+          }
+        ]
+      }
+    ],
+    "success": true,
+    "session_id": 2
+  }
+]

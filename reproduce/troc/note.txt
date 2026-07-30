@@ -1,0 +1,56 @@
+Non-isolation bugs:
+
+tidb 28092
+tidb 28095
+
+Db engine reports an error,, it is more like a semantics bug
+
+It uses dialects `WHERE a` and `WHERE cast(a as decimal)`, they are equivalent
+
+## If a is Int:
+
+In MySQL / SQLite
+
+Integers are implicitly converted to booleans:
+
+0 → false
+nonzero → true
+NULL → unknown/false in WHERE filtering
+
+## If a is string/text
+
+MySQL will try to convert the string to a number, then use the numeric truth value:
+
+"0" → 0 → false
+"123" → 123 → true
+"abc" → 0 → false
+"" → 0 → false
+NULL → NULL → filtered out
+
+SQLite
+
+SQLite has similar "truthiness" rules:
+
+Numeric 0 → false
+Numeric nonzero → true
+Strings are converted to numbers if possible
+Non-numeric strings convert to 0
+
+## These are all invalid syntax in PG
+
+## It seems that tidb uses a different logic, causing error in the two
+
+Refer to https://github.com/pingcap/tidb/issues/28092
+The bug is not related to transaction, try the following
+```sql
+/* init */ drop table if exists t;
+-- init >> 0 rows affected
+/* init */ create table t(a blob not null, b text);
+-- init >> 0 rows affected
+/* init */ insert ignore into t values (null, null), (null, 'abc');
+-- init >> 2 rows affected
+/* s1 */ update t set b = 'test' where a;
+-- s1 >> E1292: Truncated incorrect DOUBLE value: ''
+```
+
+When execute the update statement, tidb try to eval `a` as a bool, which casts it to a number firstly.

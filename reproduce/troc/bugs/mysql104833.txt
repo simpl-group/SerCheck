@@ -1,0 +1,26 @@
+Bug #104833	Inconsistent final database state under Read Committed with concurrent UPDATE
+
+Description:
+The exact public MySQL bug page currently returns: You do not have access to bug #104833.
+Source: https://bugs.mysql.com/bug.php?id=104833
+
+How to repeat:
+CREATE TABLE t(a INT, b INT)
+INSERT INTO t VALUES(NULL, 1), (2, 2), (NULL, 3)
+
+RC
+BEGIN
+UPDATE t SET a = 10
+COMMIT
+
+RC
+BEGIN
+UPDATE t SET b = 20 WHERE a
+COMMIT
+
+1-1-2-2-1-2
+END
+
+Error: Inconsistent final database state
+
+RU, RC: Verified!

@@ -1,0 +1,18 @@
+[
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "update t set a = 'xyz';",
+        "query_result": []
+      },
+      {
+        "op": "update",
+        "stmt": "update t set a = 'test' where cast(a as decimal);",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+]

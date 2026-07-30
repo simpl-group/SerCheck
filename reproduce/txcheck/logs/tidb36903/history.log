@@ -1,0 +1,18 @@
+[
+  {
+    "obs": [
+      {
+        "op": "insert",
+        "stmt": "insert into t_vwvgdc (wkey, pkey, c_rdsfbc) values (155, 228000, 99.50);",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "select ref_4.pkey as c0 from t_vwvgdc as ref_4 where 0 <> 0 union select ref_5.pkey as c0 from t_vwvgdc as ref_5;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+]

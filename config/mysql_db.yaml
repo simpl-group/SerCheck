@@ -1,0 +1,5 @@
+user: root
+password: password
+host: localhost
+database: tx_iso
+port: 3306

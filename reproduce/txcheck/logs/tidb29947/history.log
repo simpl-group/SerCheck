@@ -1,0 +1,18 @@
+[
+  {
+    "obs": [
+      {
+        "op": "delete",
+        "stmt": "delete from t_tir89b where t_tir89b.c_3pcik >= t_tir89b.c_sroc_c;",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "select * from (select count(*) over (partition by ref_0.c_0b6nxb order by ref_0.c_3pcik) as c0 from t_tir89b as ref_0) as subq_0 where subq_0.c0 <> 1;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+]

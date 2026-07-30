@@ -1,0 +1,29 @@
+[
+  {
+    "obs": [
+      {
+        "op": "delete",
+        "stmt": "delete from t_euhshb;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "insert",
+        "stmt": "insert into t_7sdcgd values (91, 167000, case when exists ( select * from (t_euhshb as ref_0 inner join t_euhshb as ref_1 on (ref_0.pkey = ref_1.wkey )) where ref_1.wkey = ( select ref_0.c_oyg4yd as c0 from t_euhshb as ref_2) ) then 1 else 2 end , 96, 71.64, '1c08ld');",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "select * from t_7sdcgd where wkey = 91;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 0
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "obs": [
+      {
+        "op": "insert",
+        "stmt": "insert into t_3nyn_c values (52, 91, 89.98, 47, 27, 0, '4nj9nb', 91);",
+        "query_result": []
+      },
+      {
+        "op": "delete",
+        "stmt": "delete from t_3nyn_c where (t_3nyn_c.wkey % t_3nyn_c.c_9kited) is NULL;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+]

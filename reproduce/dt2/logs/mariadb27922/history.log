@@ -1,0 +1,64 @@
+[
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "UPDATE t SET c1 = 5, c2 = 7;",
+        "query_result": []
+      },
+      {
+        "op": "update",
+        "stmt": "UPDATE t SET c1 = 3;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "delete",
+        "stmt": "DELETE FROM t;",
+        "query_result": []
+      }
+    ],
+    "success": false,
+    "session_id": 2
+  },
+  {
+    "obs": [
+      {
+        "op": "insert",
+        "stmt": "INSERT IGNORE INTO t(id, c1) VALUES (2, 2);",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "SELECT c1, c2 FROM t;",
+        "query_result": [
+          {
+            "c1": 2,
+            "c2": null
+          },
+          {
+            "c1": 3,
+            "c2": 7
+          }
+        ]
+      },
+      {
+        "op": "select",
+        "stmt": "SELECT c1, c2 FROM t;",
+        "query_result": [
+          {
+            "c1": 3,
+            "c2": 7
+          }
+        ]
+      }
+    ],
+    "success": true,
+    "session_id": 2
+  }
+]

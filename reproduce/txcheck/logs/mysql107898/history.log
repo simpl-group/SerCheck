@@ -1,0 +1,24 @@
+[
+  {
+    "obs": [
+      {
+        "op": "delete",
+        "stmt": "delete from t_8fhx8c;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "select",
+        "stmt": "select * from t_8fhx8c as ref_1 where ref_1.c_0byzvd not in ( select nullif(19, 19) as c0 from (select ref_2.c_zov5kd as c0 from t_8fhx8c as ref_2 ) as subq_0 window w_u6cwrd as (partition by subq_0.c0));",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 0
+  }
+]

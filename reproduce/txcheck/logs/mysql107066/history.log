@@ -1,0 +1,45 @@
+[
+  {
+    "obs": [
+      {
+        "op": "insert",
+        "stmt": "insert into t_zcfqb (wkey, pkey, c_dl_pmd, c_avevqc, c_sqqbbd, c_2wz8nc, c_qyxu0, c_slu2bd) values (182, 264000, null, 'biiumc', null, 'dwzl6d', 93.90, null);",
+        "query_result": []
+      }
+    ],
+    "success": false,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "insert",
+        "stmt": "insert into t_zcfqb (wkey, c_rvm_p, c_avevqc, c_ywxlqb, c_sqqbbd, c_2wz8nc, c_qyxu0, c_ph8nh) select 121 as c0, ref_0.c_h1m_zb as c1, ref_0.c_gsbzrd as c2, ref_0.c_hdnifc as c3, (select wkey from t_nvues order by wkey limit 1 offset 5) as c4, ref_0.c_h1m_zb as c5, ref_0.c_hdnifc as c6, ref_0.c_h1m_zb as c7 from t_nvues as ref_0 where (0 <> 0) or (ref_0.wkey is not NULL);",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "select pkey from t_zcfqb where wkey = 121;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 0
+  },
+  {
+    "obs": [
+      {
+        "op": "insert",
+        "stmt": "insert into t_zcfqb (wkey, c_rvm_p, c_avevqc, c_ywxlqb, c_sqqbbd, c_2wz8nc, c_qyxu0, c_ph8nh) select 121 as c0, ref_0.c_h1m_zb as c1, ref_0.c_gsbzrd as c2, ref_0.c_hdnifc as c3, (select wkey from t_nvues order by wkey limit 1 offset 5) as c4, ref_0.c_h1m_zb as c5, ref_0.c_hdnifc as c6, ref_0.c_h1m_zb as c7 from t_nvues as ref_0 where (0 <> 0) or (ref_0.wkey is not NULL);",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "select pkey from t_zcfqb where wkey = 121;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 0
+  }
+]

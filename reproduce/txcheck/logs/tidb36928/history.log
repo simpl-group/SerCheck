@@ -1,0 +1,23 @@
+[
+  {
+    "obs": [
+      {
+        "op": "delete",
+        "stmt": "delete from t_pjxdzd;",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "select * from t_kkdrvd where LOG(t_kkdrvd.c_4wxknd) not in ( select 1 from t_pjxdzd as ref_0 where 10 between (null % CRC32('lcc8id' || 'n_5gbd')) and case when ref_0.wkey is NULL then 49 else (49 / 45) end);",
+        "query_result": []
+      },
+      {
+        "op": "update",
+        "stmt": "update t_kkdrvd set wkey = 92 where LOG(t_kkdrvd.c_4wxknd) not in ( select 1 from t_pjxdzd as ref_0 where 10 between (null % CRC32('lcc8id' || 'n_5gbd')) and case when ref_0.wkey is NULL then 49 else (49 / 45) end);",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+]

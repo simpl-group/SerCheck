@@ -1,0 +1,33 @@
+Bug #104986	Weird SELECT View when a record is modified to a same value by two transactions
+
+Description:
+The exact public MySQL bug page currently returns: You do not have access to bug #104986.
+Source: https://bugs.mysql.com/bug.php?id=104986
+
+Note: the public MySQL tracker marks Bug #104986 as a duplicate of Bug #100328.
+
+## Same as tidb28212 
+
+How to repeat:
+CREATE TABLE t(a int, b int)
+INSERT INTO t VALUES(0, 0), (1, 1), (2, 2)
+
+RR
+BEGIN
+SELECT * FROM t -- [(0, 0), (1, 1), (2, 2)]
+SELECT * FROM t -- [(0, 0), (1, 1), (2, 2)]
+UPDATE t SET a = 10
+SELECT * FROM t -- [(10, 0), (1, 1), (10, 2)]
+COMMIT
+
+RR
+BEGIN
+UPDATE t SET a = 10 WHERE b = 1
+COMMIT
+
+1-1-2-2-2-1-1-1-1
+END
+
+Error: Inconsistent query result
+
+Duplicate...

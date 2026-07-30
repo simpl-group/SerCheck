@@ -1,0 +1,113 @@
+#107887: INSERT stmt in ROLLBACK txn affects UPDATE stmt in COMMIT txn (READ COMMITTED)
+
+Description:
+I used my fuzzer to test the MySQL server and found a transaction bug.
+
+In the isolation level of READ COMMITTED, the INSERT statement in the ROLLBACK transaction affects the result of the UPDATE statement in the COMMIT transaction.
+
+How to repeat:
+** Setup the environment **
+
+/usr/local/mysql/bin/mysqld_safe &
+/usr/local/mysql/bin/mysql -uroot
+mysql> create database testdb;
+mysql> \q
+/usr/local/mysql/bin/mysql -uroot -Dtestdb < mysql_bk.sql (mysql_bk.sql is in the attached)
+
+Then, we use test case 1 and test case 2 to test MySQL separately under the environment we set up. They should return the same results but they did not.
+
+** Test case 1 **
+
+// setup two connection, conn_0 and conn_1
+conn_0> /usr/local/mysql/bin/mysql -uroot -Dtestdb < mysql_bk.sql (mysql_bk.sql is in the attached)
+conn_0> mysql -h "127.0.0.1" -u root -P 4000 -D testdb
+conn_0> SET GLOBAL TRANSACTION ISOLATION LEVEL READ COMMITTED; --- set to READ COMMITTED isolation level
+conn_1> mysql -h "127.0.0.1" -u root -P 4000 -D testdb
+conn_1> SET GLOBAL TRANSACTION ISOLATION LEVEL READ COMMITTED; --- set to READ COMMITTED isolation level
+
+conn_0> START TRANSACTION;
+conn_1> START TRANSACTION;
+conn_1> insert into t_cqieb values
+(141, 210000, 41.72, 56, 76, null, 32.6, null, 11, 12, 74),
+(141, 211000, 41.73, 87, 84, null, 11.2, 79.63, null, 58, 4),
+(141, 212000, 41.73, 87, 84, null, 11.2, 79.63, null, 58, 4),
+(141, 213000, null, null, null, null, null, null, null, null, null);
+conn_1> ROLLBACK;
+conn_0> update t_cqieb set
+wkey = 116 
+where t_cqieb.c_rejdnc not in (
+select
+subq_0.c0 as c0
+from
+(select
+ref_8.c_myvn4d as c0
+from
+t_b9lvzc as ref_8
+where ref_8.c_lszpl < ref_8.c_t41kdd) as subq_0
+where subq_0.c0 < (  
+select
+ref_9.c_1xf8oc as c0
+from
+(t_b9lvzc as ref_9
+left outer join t_b9lvzc as ref_10
+on (ref_9.c_t41kdd = ref_10.wkey ))
+where ref_9.c_t41kdd <> ref_10.pkey)
+order by c0 asc);
+conn_0> select * from t_cqieb where wkey = 116;
+conn_0> COMMIT;
+
+** Execution result of UPDATE statement in conn_0 (Test case 1) **
+
+Query OK, 39 rows affected (0.00 sec)
+Rows matched: 39  Changed: 39  Warnings: 0
+
+** Output of SELECT statement in conn_0 (Test case 1) **
+
++------+-------+---------+----------+----------+----------+----------+--------------+--------------+----------+----------+
+| wkey | pkey  | c_jyr9r | c_abru9d | c_ljfbec | c_u91c6b | c_8ylmeb | c_rejdnc     | c_zyinj      | c_llfuod | c_lda_vb |
++------+-------+---------+----------+----------+----------+----------+--------------+--------------+----------+----------+
+|  116 | 15000 |   42.63 |       27 |       85 |       19 |     NULL |         NULL |        54.97 |       25 |       49 |
+|  116 | 16000 |   31.55 |       59 |       90 |       84 |     NULL |         NULL |        50.66 |       87 |       93 |
+|  116 | 17000 |    23.2 |       98 |       21 |       16 |     NULL |         NULL |        59.85 |       84 |       66 |
+|  ... |   ... |     ... |      ... |      ... |      ... |      ... |          ... |          ... |      ... |      ... |
+|  116 | 82000 |   44.51 |       20 |       22 |       59 |    90.67 |         63.3 |        43.95 |      100 |       75 |
++------+-------+---------+----------+----------+----------+----------+--------------+--------------+----------+----------+
+39 rows in set (0.00 sec)
+
+** Test case 2 **
+
+conn_0> /usr/local/mysql/bin/mysql -uroot -Dtestdb < mysql_bk.sql (mysql_bk.sql is in the attached)
+conn_0> mysql -h "127.0.0.1" -u root -P 4000 -D testdb
+
+conn_0> BEGIN OPTIMISTIC;
+conn_0> update t_cqieb set
+wkey = 116 
+where t_cqieb.c_rejdnc not in (
+select
+subq_0.c0 as c0
+from
+(select
+ref_8.c_myvn4d as c0
+from
+t_b9lvzc as ref_8
+where ref_8.c_lszpl < ref_8.c_t41kdd) as subq_0
+where subq_0.c0 < (  
+select
+ref_9.c_1xf8oc as c0
+from
+(t_b9lvzc as ref_9
+left outer join t_b9lvzc as ref_10
+on (ref_9.c_t41kdd = ref_10.wkey ))
+where ref_9.c_t41kdd <> ref_10.pkey)
+order by c0 asc);
+conn_0> select * from t_cqieb where wkey = 116;
+conn_0> COMMIT;
+
+** Execution result of UPDATE statement in conn_0 (Test case 1) **
+
+Query OK, 0 rows affected (0.00 sec)
+Rows matched: 0  Changed: 0  Warnings: 0
+
+** Output of SELECT statement in conn_0 (Test case 1) **
+
+Empty set (0.00 sec)

@@ -1,0 +1,29 @@
+[
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "update t set b = 'test' where a;",
+        "query_result": []
+      }
+    ],
+    "success": false,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "update t set b = 'def';",
+        "query_result": []
+      },
+      {
+        "op": "update",
+        "stmt": "update t set b = 'test' where;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+]

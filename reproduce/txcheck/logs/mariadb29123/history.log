@@ -1,0 +1,35 @@
+[
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "update t_j_eqsc set wkey = 37, c_fm792b = PI();",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 0
+  },
+  {
+    "obs": [
+      {
+        "op": "select",
+        "stmt": "select * from t_j_eqsc where t_j_eqsc.c_fm792b not in ( select PI() as c0 from t_xqlwp as ref_0);",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "insert",
+        "stmt": "insert into t_j_eqsc (wkey, pkey) values (79, 162000);",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 2
+  }
+]

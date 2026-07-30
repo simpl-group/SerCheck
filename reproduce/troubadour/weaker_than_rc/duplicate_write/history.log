@@ -1,0 +1,30 @@
+[
+  {
+    "obs": [
+      {
+        "op": "insert",
+        "stmt": "INSERT INTO store (k, val) VALUES (3, 0)",
+        "query_result": [],
+        "affected_rows": 1
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "select",
+        "stmt": "SELECT * FROM store WHERE k = 3",
+        "query_result": [
+          {"k": 3, "val": 0},
+          {"k": 3, "val": 0}
+        ],
+        "affected_rows": 0
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+
+]

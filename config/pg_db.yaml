@@ -1,0 +1,6 @@
+# Database connection settings for workload/experiment.
+user: postgres
+password: password
+host: localhost
+database: tx_iso
+port: 5432

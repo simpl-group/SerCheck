@@ -1,0 +1,35 @@
+[
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "UPDATE store SET val = 5 WHERE k = 1",
+        "query_result": [],
+        "affected_rows": 1
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "UPDATE store SET val = 6 WHERE k = 2",
+        "query_result": [],
+        "affected_rows": 1
+      },
+      {
+        "op": "select",
+        "stmt": "SELECT * FROM store",
+        "query_result": [
+        {"k": 1, "val" : 3},
+        {"k": 2, "val" : 6}
+        ],
+        "affected_rows": 0
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+]

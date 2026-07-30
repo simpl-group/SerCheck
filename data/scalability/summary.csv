@@ -1,0 +1,27 @@
+num_session,txs_per_session,ops_per_tx,read_percentage,overlap_percentage,use_shared_state,use_partial_eval,elapsed_seconds,memory_gb,success,success_txs,error,sat_result
+20,10,20,50.0,80.0,True,True,67099.5635,492.3330,False,200,exit code -9,
+20,10,20,90.0,80.0,True,True,53761.3855,499.1601,False,200,exit code -9,
+20,10,20,95.0,80.0,True,True,64077.8811,498.2857,False,200,exit code -9,
+20,10,20,95.0,90.0,True,True,70119.5189,498.1660,False,200,exit code -9,
+20,10,20,95.0,95.0,True,True,15664.8635,499.1263,False,200,exit code -9,
+
+
+
+10,10,20,50.0,80.0,True,True,554.1008,4.8351,True,100,,sat
+
+10,1,20,95.0,90.0,True,True,0.0543,0.0298,True,10,,sat
+10,100,20,95.0,90.0,True,True,51796.5525,499.1560,False,1000,exit code -9,
+10,201,20,95.0,90.0,True,True,52223.4732,499.0896,False,2010,exit code -9,
+10,401,20,95.0,90.0,True,True,14184.3785,499.1002,False,4010,exit code -9,
+10,601,20,95.0,90.0,True,True,8558.0829,499.1185,False,6010,exit code -9,
+10,801,20,95.0,90.0,True,True,11020.3742,499.0544,False,8010,exit code -9,
+10,1000,20,95.0,90.0,True,True,10653.4471,499.1514,False,10000,exit code -9,
+
+
+10,1,20,95.0,90.0,True,True,0.0554,0.0298,True,10,,sat
+10,11,20,95.0,90.0,True,True,85.4686,1.3873,True,110,,sat
+10,21,20,95.0,90.0,True,True,388.3159,7.4136,True,210,,sat
+10,31,20,95.0,90.0,True,True,561.7464,9.5139,True,310,,sat
+10,41,20,95.0,90.0,True,True,5688.7319,73.1879,True,410,,sat
+10,50,20,95.0,90.0,True,True,14794.7056,193.5851,True,500,,sat
+10,60,20,95.0,90.0,True,True,51081.7073,499.1810,False,600,exit code -9,

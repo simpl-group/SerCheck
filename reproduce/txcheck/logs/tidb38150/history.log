@@ -1,0 +1,37 @@
+[
+  {
+    "obs": [
+      {
+        "op": "select",
+        "stmt": "select t_cp0sl.wkey as c0, t_cp0sl.pkey as c1, t_cp0sl.c_1_kgbc as c2, t_cp0sl.c_dw8ly as c3 from t_cp0sl where t_cp0sl.c_1_kgbc not in ( select subq_0.c0 as c0 from (select ref_0.c_p5i5kc as c0, ref_0.wkey as c1 from t_d0c_g as ref_0 window w_9grx2d as ( partition by ref_0.pkey order by ref_0.c_eephud desc)) as subq_0 where 77 not in ( select 1 as c0 from t_d0c_g as ref_1));",
+        "query_result": []
+      },
+      {
+        "op": "update",
+        "stmt": "update t_cp0sl set wkey = 59 where t_cp0sl.c_1_kgbc not in ( select subq_0.c0 as c0 from (select ref_0.c_p5i5kc as c0, ref_0.wkey as c1 from t_d0c_g as ref_0 window w_9grx2d as ( partition by ref_0.pkey order by ref_0.c_eephud desc)) as subq_0 where 77 not in ( select 1 as c0 from t_d0c_g as ref_1));",
+        "query_result": [],
+        "affected_rows": 3
+      },
+      {
+        "op": "select",
+        "stmt": "select t_cp0sl.wkey as c0, t_cp0sl.pkey as c1, t_cp0sl.c_1_kgbc as c2, t_cp0sl.c_dw8ly as c3 from t_cp0sl where wkey = 59;",
+        "query_result": [
+          {
+            "c0": "59",
+            "c1": "16000",
+            "c2": null,
+            "c3": "100.57"
+          },
+          {
+            "c0": "59",
+            "c1": "17000",
+            "c2": null,
+            "c3": "34.89"
+          }
+        ]
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+]

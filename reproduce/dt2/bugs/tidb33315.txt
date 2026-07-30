@@ -1,0 +1,28 @@
+Weird SELECT when table has the primary key #33315
+
+Source: https://github.com/pingcap/tidb/issues/33315
+
+Bug Report
+
+Minimal reproduce step:
+
+/* init */ CREATE TABLE t (c1 INT PRIMARY KEY, c2 INT);
+/* init */ INSERT INTO t (c1, c2) VALUES (1, 1);
+
+/* t1 */ BEGIN;
+/* t1 */ UPDATE t SET c1=2, c2=2;
+/* t2 */ BEGIN;
+/* t2 */ DELETE FROM t;  -- t2 blocked
+/* t1 */ COMMIT;  -- t2 unblocked
+/* t2 */ SELECT * FROM t;
+/* t2 */ COMMIT;
+
+Expected:
+The SELECT statement in the second transaction should return an empty set.
+
+Actual:
+The SELECT statement in the second transaction returns (1, 1).
+
+Note:
+The issue report says the non-empty SELECT only appears when the table has the
+primary key.

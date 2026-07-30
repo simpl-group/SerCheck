@@ -1,0 +1,29 @@
+[
+  {
+    "obs": [
+      {
+        "op": "delete",
+        "stmt": "delete from t_q_zw9c;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "select",
+        "stmt": "select ref_14.c_qpjzzd as c1 from t_q_zw9c as ref_14;",
+        "query_result": [{"c1": 0}]
+      },
+      {
+        "op": "select",
+        "stmt": "select ref_14.c_qpjzzd as c1 from t_q_zw9c as ref_14;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 2
+  }
+]

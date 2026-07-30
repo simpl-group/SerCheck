@@ -1,0 +1,78 @@
+[
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "update t set a = 10 where b = 1;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 2
+  },
+  {
+    "obs": [
+      {
+        "op": "select",
+        "stmt": "select * from t;",
+        "query_result": [
+          {
+            "a": 0,
+            "b": 0
+          },
+          {
+            "a": 1,
+            "b": 1
+          },
+          {
+            "a": 2,
+            "b": 2
+          }
+        ]
+      },
+      {
+        "op": "select",
+        "stmt": "select * from t;",
+        "query_result": [
+          {
+            "a": 0,
+            "b": 0
+          },
+          {
+            "a": 1,
+            "b": 1
+          },
+          {
+            "a": 2,
+            "b": 2
+          }
+        ]
+      },
+      {
+        "op": "update",
+        "stmt": "update t set a = 10 where true;",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "select * from t;",
+        "query_result": [
+          {
+            "a": 10,
+            "b": 0
+          },
+          {
+            "a": 1,
+            "b": 1
+          },
+          {
+            "a": 10,
+            "b": 2
+          }
+        ]
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+]

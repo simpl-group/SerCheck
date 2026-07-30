@@ -1,0 +1,17 @@
+[
+  {
+    "obs": [
+      {
+        "op": "select",
+        "stmt": "SELECT * FROM store WHERE k = 1",
+        "query_result": [
+          {"k": 1, "val": 1}
+        ],
+        "affected_rows": 0
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+
+]

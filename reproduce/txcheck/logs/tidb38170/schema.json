@@ -1,0 +1,52 @@
+{
+  "t_cqmg3b": {
+    "columns": [
+      {
+        "name": "wkey",
+        "type": "Int"
+      },
+      {
+        "name": "pkey",
+        "type": "Int"
+      },
+      {
+        "name": "c_anpf_c",
+        "type": "Int"
+      },
+      {
+        "name": "c_b_fp_c",
+        "type": "String"
+      },
+      {
+        "name": "c_ndccfb",
+        "type": "Int"
+      },
+      {
+        "name": "c_8rswc",
+        "type": "Int"
+      }
+    ],
+    "row_id_columns": [
+      "pkey"
+    ]
+  },
+  "t_dnmxh": {
+    "columns": [
+      {
+        "name": "wkey",
+        "type": "Int"
+      },
+      {
+        "name": "pkey",
+        "type": "Int"
+      },
+      {
+        "name": "c_xhsndb",
+        "type": "Float"
+      }
+    ],
+    "row_id_columns": [
+      "pkey"
+    ]
+  }
+}

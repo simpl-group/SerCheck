@@ -1,0 +1,39 @@
+[
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "update t_g6ckkb set wkey = 162;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "select",
+        "stmt": "select * from t_g6ckkb;",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "select * from t_rpjlsd where t_rpjlsd.c_pfd8ab <= (select min(wkey) from t_g6ckkb);",
+        "query_result": []
+      },
+      {
+        "op": "update",
+        "stmt": "update t_rpjlsd set wkey = 63 where t_rpjlsd.c_pfd8ab <= (select min(wkey) from t_g6ckkb);",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "select * from t_rpjlsd where wkey = 63;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 0
+  }
+]

@@ -1,0 +1,8 @@
+num_session,txs_per_session,ops_per_tx,read_percentage,overlap_percentage,use_shared_state,use_partial_eval,elapsed_seconds,memory_gb,success,success_txs,error,sat_result
+10,1,20,95.0,90.0,True,True,0.0554,0.0298,True,10,,sat
+10,11,20,95.0,90.0,True,True,85.4686,1.3873,True,110,,sat
+10,21,20,95.0,90.0,True,True,388.3159,7.4136,True,210,,sat
+10,31,20,95.0,90.0,True,True,561.7464,9.5139,True,310,,sat
+10,41,20,95.0,90.0,True,True,5688.7319,73.1879,True,410,,sat
+10,50,20,95.0,90.0,True,True,14794.7056,193.5851,True,500,,sat
+10,60,20,95.0,90.0,True,True,51081.7073,499.1810,False,600,exit code -9,

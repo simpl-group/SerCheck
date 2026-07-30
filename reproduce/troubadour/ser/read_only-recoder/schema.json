@@ -1,0 +1,15 @@
+{
+  "store": {
+    "columns": [
+      {
+        "name": "k",
+        "type": "Int"
+      },
+      {
+        "name": "val",
+        "type": "Int"
+      }
+    ],
+    "row_id_column": "k"
+  }
+}

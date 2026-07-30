@@ -1,0 +1,127 @@
+{
+  "t_0w18nc": {
+    "columns": [
+      {
+        "name": "wkey",
+        "type": "Int"
+      },
+      {
+        "name": "pkey",
+        "type": "Int"
+      },
+      {
+        "name": "c_yt72zb",
+        "type": "Int"
+      },
+      {
+        "name": "c_i_flqc",
+        "type": "String"
+      },
+      {
+        "name": "c_ysip6d",
+        "type": "String"
+      },
+      {
+        "name": "c__rw_jb",
+        "type": "Int"
+      }
+    ],
+    "row_id_columns": [
+      "pkey"
+    ]
+  },
+  "t_4rbssc": {
+    "columns": [
+      {
+        "name": "wkey",
+        "type": "Int"
+      },
+      {
+        "name": "pkey",
+        "type": "Int"
+      },
+      {
+        "name": "c_umaal",
+        "type": "String"
+      },
+      {
+        "name": "c_qrgwb",
+        "type": "String"
+      },
+      {
+        "name": "c_wzm9wc",
+        "type": "Int"
+      },
+      {
+        "name": "c_8u7ipc",
+        "type": "Float"
+      },
+      {
+        "name": "c_mqgwfb",
+        "type": "Int"
+      },
+      {
+        "name": "c_sbxs3c",
+        "type": "Int"
+      },
+      {
+        "name": "c_kkizw",
+        "type": "String"
+      },
+      {
+        "name": "c_7j_zjb",
+        "type": "Int"
+      }
+    ],
+    "row_id_columns": [
+      "pkey"
+    ]
+  },
+  "t__w2gab": {
+    "columns": [
+      {
+        "name": "wkey",
+        "type": "Int"
+      },
+      {
+        "name": "pkey",
+        "type": "Int"
+      },
+      {
+        "name": "c_ntsmbb",
+        "type": "String"
+      },
+      {
+        "name": "c_gt5hk",
+        "type": "String"
+      },
+      {
+        "name": "c_sjxrx",
+        "type": "String"
+      },
+      {
+        "name": "c_lba4ac",
+        "type": "Float"
+      },
+      {
+        "name": "c_79u9mc",
+        "type": "Float"
+      },
+      {
+        "name": "c_baxlp",
+        "type": "Int"
+      },
+      {
+        "name": "c_ckip3c",
+        "type": "String"
+      },
+      {
+        "name": "c_stq_eb",
+        "type": "Float"
+      }
+    ],
+    "row_id_columns": [
+      "pkey"
+    ]
+  }
+}

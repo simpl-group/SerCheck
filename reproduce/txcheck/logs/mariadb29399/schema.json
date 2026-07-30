@@ -1,0 +1,119 @@
+{
+  "t_iz1jhb": {
+    "columns": [
+      {
+        "name": "wkey",
+        "type": "Int"
+      },
+      {
+        "name": "pkey",
+        "type": "Int"
+      },
+      {
+        "name": "c_rieqr",
+        "type": "Float"
+      },
+      {
+        "name": "c_pnfesd",
+        "type": "String"
+      },
+      {
+        "name": "c_pyw0fd",
+        "type": "Int"
+      }
+    ],
+    "row_id_columns": [
+      "pkey"
+    ]
+  },
+  "t_j_eqsc": {
+    "columns": [
+      {
+        "name": "wkey",
+        "type": "Int"
+      },
+      {
+        "name": "pkey",
+        "type": "Int"
+      },
+      {
+        "name": "c_r2ct0",
+        "type": "Int"
+      },
+      {
+        "name": "c_fm792b",
+        "type": "Float"
+      },
+      {
+        "name": "c_lbwsvd",
+        "type": "Int"
+      },
+      {
+        "name": "c_2_hecd",
+        "type": "String"
+      },
+      {
+        "name": "c_iaswod",
+        "type": "Int"
+      },
+      {
+        "name": "c_mhoxvc",
+        "type": "String"
+      }
+    ],
+    "row_id_columns": [
+      "pkey"
+    ]
+  },
+  "t_xqlwp": {
+    "columns": [
+      {
+        "name": "wkey",
+        "type": "Int"
+      },
+      {
+        "name": "pkey",
+        "type": "Int"
+      },
+      {
+        "name": "c_o9tn3d",
+        "type": "String"
+      },
+      {
+        "name": "c_nqwjm",
+        "type": "String"
+      },
+      {
+        "name": "c_xxmss",
+        "type": "String"
+      },
+      {
+        "name": "c_wthydc",
+        "type": "Float"
+      },
+      {
+        "name": "c_w3gaz",
+        "type": "String"
+      },
+      {
+        "name": "c_l9gqbb",
+        "type": "Float"
+      },
+      {
+        "name": "c_1fnn6d",
+        "type": "String"
+      },
+      {
+        "name": "c_ydnhic",
+        "type": "Int"
+      },
+      {
+        "name": "c_5eibb",
+        "type": "String"
+      }
+    ],
+    "row_id_columns": [
+      "pkey"
+    ]
+  }
+}

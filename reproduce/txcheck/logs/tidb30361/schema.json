@@ -1,0 +1,21 @@
+{
+  "t_q_zw9c": {
+    "columns": [
+      {
+        "name": "c_qpjzzd",
+        "type": "Int"
+      },
+      {
+        "name": "c_1mp0eb",
+        "type": "Int"
+      },
+      {
+        "name": "c_3dcuc",
+        "type": "Float"
+      }
+    ],
+    "row_id_columns": [
+      "c_qpjzzd"
+    ]
+  }
+}

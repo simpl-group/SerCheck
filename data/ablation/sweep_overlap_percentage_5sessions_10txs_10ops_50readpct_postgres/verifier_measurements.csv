@@ -1,0 +1,241 @@
+num_session,txs_per_session,ops_per_tx,read_percentage,overlap_percentage,use_shared_state,use_partial_eval,elapsed_seconds,memory_gb,success,success_txs,error,sat_result
+5,10,10,50.0,0,True,True,583.4834,5.5499,True,50,,sat
+5,10,10,50.0,0,True,True,493.8066,4.7551,True,50,,sat
+5,10,10,50.0,0,True,True,,5.5161,False,50,timeout after 600s,
+5,10,10,50.0,0,True,True,0.2564,0.0298,True,50,,sat
+5,10,10,50.0,0,True,True,,5.4269,False,50,timeout after 600s,
+5,10,10,50.0,0,True,True,,5.6412,False,50,timeout after 600s,
+5,10,10,50.0,0,True,True,,5.3771,False,50,timeout after 600s,
+5,10,10,50.0,0,True,True,8.1240,0.0757,True,50,,sat
+5,10,10,50.0,0,True,True,105.0535,0.9738,True,50,,sat
+5,10,10,50.0,0,True,True,234.8989,2.3428,True,50,,sat
+5,10,10,50.0,0,True,False,,7.4404,False,50,timeout after 600s,
+5,10,10,50.0,0,True,False,,5.9489,False,50,timeout after 600s,
+5,10,10,50.0,0,True,False,,6.7432,False,50,timeout after 600s,
+5,10,10,50.0,0,True,False,,6.7260,False,50,timeout after 600s,
+5,10,10,50.0,0,True,False,,7.0293,False,50,timeout after 600s,
+5,10,10,50.0,0,True,False,,6.4152,False,50,timeout after 600s,
+5,10,10,50.0,0,True,False,,7.1260,False,50,timeout after 600s,
+5,10,10,50.0,0,True,False,,6.3560,False,50,timeout after 600s,
+5,10,10,50.0,0,True,False,,5.5044,False,50,timeout after 600s,
+5,10,10,50.0,0,True,False,,7.1206,False,50,timeout after 600s,
+5,10,10,50.0,0,False,True,,0.0337,False,50,timeout after 600s,
+5,10,10,50.0,0,False,True,,0.0352,False,50,timeout after 600s,
+5,10,10,50.0,0,False,True,,0.0352,False,50,timeout after 600s,
+5,10,10,50.0,0,False,True,34.0522,0.0356,True,50,,sat
+5,10,10,50.0,0,False,True,,0.0361,False,50,timeout after 600s,
+5,10,10,50.0,0,False,True,,0.0361,False,50,timeout after 600s,
+5,10,10,50.0,0,False,True,,0.0366,False,50,timeout after 600s,
+5,10,10,50.0,0,False,True,,0.0371,False,50,timeout after 600s,
+5,10,10,50.0,0,False,True,,0.0376,False,50,timeout after 600s,
+5,10,10,50.0,0,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,0,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,0,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,0,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,0,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,0,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,0,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,0,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,0,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,0,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,0,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,True,True,,6.6998,False,50,timeout after 600s,
+5,10,10,50.0,20,True,True,2.1557,0.0381,True,50,,sat
+5,10,10,50.0,20,True,True,,7.6673,False,50,timeout after 600s,
+5,10,10,50.0,20,True,True,93.1854,1.0989,True,50,,sat
+5,10,10,50.0,20,True,True,33.1511,0.3993,True,50,,sat
+5,10,10,50.0,20,True,True,58.1838,0.7351,True,50,,sat
+5,10,10,50.0,20,True,True,,6.0477,False,50,timeout after 600s,
+5,10,10,50.0,20,True,True,,6.7047,False,50,timeout after 600s,
+5,10,10,50.0,20,True,True,247.7256,2.8534,True,50,,sat
+5,10,10,50.0,20,True,True,,9.1284,False,50,timeout after 600s,
+5,10,10,50.0,20,True,False,,12.7952,False,50,timeout after 600s,
+5,10,10,50.0,20,True,False,,14.7491,False,50,timeout after 600s,
+5,10,10,50.0,20,True,False,,10.6938,False,50,timeout after 600s,
+5,10,10,50.0,20,True,False,,12.2816,False,50,timeout after 600s,
+5,10,10,50.0,20,True,False,,8.1877,False,50,timeout after 600s,
+5,10,10,50.0,20,True,False,,8.8479,False,50,timeout after 600s,
+5,10,10,50.0,20,True,False,,11.2294,False,50,timeout after 600s,
+5,10,10,50.0,20,True,False,,8.5303,False,50,timeout after 600s,
+5,10,10,50.0,20,True,False,,13.6826,False,50,timeout after 600s,
+5,10,10,50.0,20,True,False,,11.3721,False,50,timeout after 600s,
+5,10,10,50.0,20,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,20,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,True,True,7.2604,0.1167,True,50,,sat
+5,10,10,50.0,40,True,True,39.6037,0.5745,True,50,,sat
+5,10,10,50.0,40,True,True,10.2645,0.1345,True,50,,sat
+5,10,10,50.0,40,True,True,,9.1173,False,50,timeout after 600s,
+5,10,10,50.0,40,True,True,112.1997,1.4584,True,50,,sat
+5,10,10,50.0,40,True,True,,7.2528,False,50,timeout after 600s,
+5,10,10,50.0,40,True,True,,6.4696,False,50,timeout after 600s,
+5,10,10,50.0,40,True,True,,6.8356,False,50,timeout after 600s,
+5,10,10,50.0,40,True,True,447.3515,6.9976,True,50,,sat
+5,10,10,50.0,40,True,True,35.8994,0.5128,True,50,,sat
+5,10,10,50.0,40,True,False,,15.7188,False,50,timeout after 600s,
+5,10,10,50.0,40,True,False,,10.5175,False,50,timeout after 600s,
+5,10,10,50.0,40,True,False,,19.2270,False,50,timeout after 600s,
+5,10,10,50.0,40,True,False,,11.0848,False,50,timeout after 600s,
+5,10,10,50.0,40,True,False,,17.6081,False,50,timeout after 600s,
+5,10,10,50.0,40,True,False,,11.4590,False,50,timeout after 600s,
+5,10,10,50.0,40,True,False,,11.8980,False,50,timeout after 600s,
+5,10,10,50.0,40,True,False,,11.8629,False,50,timeout after 600s,
+5,10,10,50.0,40,True,False,,14.4543,False,50,timeout after 600s,
+5,10,10,50.0,40,True,False,,17.2356,False,50,timeout after 600s,
+5,10,10,50.0,40,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,True,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,40,False,False,,0.0381,False,50,timeout after 600s,
+5,10,10,50.0,60,True,True,18.8752,0.3296,True,50,,sat
+5,10,10,50.0,60,True,True,0.1506,0.0381,True,50,,sat
+5,10,10,50.0,60,True,True,0.1507,0.0381,True,50,,sat
+5,10,10,50.0,60,True,True,5.7077,0.1025,True,50,,sat
+5,10,10,50.0,60,True,True,2.4535,0.0508,True,50,,sat
+5,10,10,50.0,60,True,True,2.8542,0.0508,True,50,,sat
+5,10,10,50.0,60,True,True,1.1018,0.0386,True,50,,sat
+5,10,10,50.0,60,True,True,392.1701,4.8950,True,50,,sat
+5,10,10,50.0,60,True,True,21.2292,0.4111,True,50,,sat
+5,10,10,50.0,60,True,True,2.3537,0.0513,True,50,,sat
+5,10,10,50.0,60,True,False,,22.9675,False,50,timeout after 600s,
+5,10,10,50.0,60,True,False,,21.8834,False,50,timeout after 600s,
+5,10,10,50.0,60,True,False,,14.7087,False,50,timeout after 600s,
+5,10,10,50.0,60,True,False,,17.2318,False,50,timeout after 600s,
+5,10,10,50.0,60,True,False,,13.0695,False,50,timeout after 600s,
+5,10,10,50.0,60,True,False,,16.1631,False,50,timeout after 600s,
+5,10,10,50.0,60,True,False,,10.7603,False,50,timeout after 600s,
+5,10,10,50.0,60,True,False,,13.2584,False,50,timeout after 600s,
+5,10,10,50.0,60,True,False,,17.1128,False,50,timeout after 600s,
+5,10,10,50.0,60,True,False,,13.4064,False,50,timeout after 600s,
+5,10,10,50.0,60,False,True,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,True,0.3013,0.0386,True,50,,sat
+5,10,10,50.0,60,False,True,0.3009,0.0386,True,50,,sat
+5,10,10,50.0,60,False,True,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,True,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,True,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,True,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,True,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,True,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,True,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,False,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,False,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,False,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,False,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,False,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,False,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,False,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,False,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,False,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,60,False,False,,0.0386,False,50,timeout after 600s,
+5,10,10,50.0,80,True,True,0.1005,0.0386,True,50,,sat
+5,10,10,50.0,80,True,True,16.1714,0.2620,True,50,,sat
+5,10,10,50.0,80,True,True,2.6545,0.0586,True,50,,sat
+5,10,10,50.0,80,True,True,20.1286,0.4156,True,50,,sat
+5,10,10,50.0,80,True,True,0.9518,0.0386,True,50,,sat
+5,10,10,50.0,80,True,True,0.1011,0.0386,True,50,,sat
+5,10,10,50.0,80,True,True,0.0506,0.0386,True,50,,sat
+5,10,10,50.0,80,True,True,0.6515,0.0386,True,50,,sat
+5,10,10,50.0,80,True,True,3.3561,0.0693,True,50,,sat
+5,10,10,50.0,80,True,True,3.1550,0.0635,True,50,,sat
+5,10,10,50.0,80,True,False,,19.2675,False,50,timeout after 600s,
+5,10,10,50.0,80,True,False,,14.8678,False,50,timeout after 600s,
+5,10,10,50.0,80,True,False,,11.9581,False,50,timeout after 600s,
+5,10,10,50.0,80,True,False,,19.5378,False,50,timeout after 600s,
+5,10,10,50.0,80,True,False,,17.2316,False,50,timeout after 600s,
+5,10,10,50.0,80,True,False,,13.0237,False,50,timeout after 600s,
+5,10,10,50.0,80,True,False,,15.5167,False,50,timeout after 600s,
+5,10,10,50.0,80,True,False,,16.6413,False,50,timeout after 600s,
+5,10,10,50.0,80,True,False,,13.3066,False,50,timeout after 600s,
+5,10,10,50.0,80,True,False,,13.7039,False,50,timeout after 600s,
+5,10,10,50.0,80,False,True,0.3010,0.0391,True,50,,sat
+5,10,10,50.0,80,False,True,,0.0391,False,50,timeout after 600s,
+5,10,10,50.0,80,False,True,,0.0391,False,50,timeout after 600s,
+5,10,10,50.0,80,False,True,,0.0391,False,50,timeout after 600s,
+5,10,10,50.0,80,False,True,,0.0391,False,50,timeout after 600s,
+5,10,10,50.0,80,False,True,9.3136,0.0391,True,50,,sat
+5,10,10,50.0,80,False,True,0.0506,0.0391,True,50,,sat
+5,10,10,50.0,80,False,True,493.9444,0.0391,True,50,,sat
+5,10,10,50.0,80,False,True,,0.0391,False,50,timeout after 600s,
+5,10,10,50.0,80,False,True,,0.0391,False,50,timeout after 600s,
+5,10,10,50.0,80,False,False,,0.0391,False,50,timeout after 600s,
+5,10,10,50.0,80,False,False,,0.0391,False,50,timeout after 600s,
+5,10,10,50.0,80,False,False,,0.0391,False,50,timeout after 600s,
+5,10,10,50.0,80,False,False,,0.0391,False,50,timeout after 600s,
+5,10,10,50.0,80,False,False,,0.0391,False,50,timeout after 600s,
+5,10,10,50.0,80,False,False,,0.0391,False,50,timeout after 600s,
+5,10,10,50.0,80,False,False,,0.0391,False,50,timeout after 600s,
+5,10,10,50.0,80,False,False,,0.0391,False,50,timeout after 600s,
+5,10,10,50.0,80,False,False,,0.0391,False,50,timeout after 600s,
+5,10,10,50.0,80,False,False,,0.0391,False,50,timeout after 600s,
+5,10,10,50.0,100,True,True,0.0505,0.0391,True,50,,sat
+5,10,10,50.0,100,True,True,0.0504,0.0391,True,50,,sat
+5,10,10,50.0,100,True,True,0.0504,0.0391,True,50,,sat
+5,10,10,50.0,100,True,True,0.1006,0.0391,True,50,,sat
+5,10,10,50.0,100,True,True,0.2006,0.0391,True,50,,sat
+5,10,10,50.0,100,True,True,0.0507,0.0391,True,50,,sat
+5,10,10,50.0,100,True,True,0.1005,0.0391,True,50,,sat
+5,10,10,50.0,100,True,True,0.1005,0.0391,True,50,,sat
+5,10,10,50.0,100,True,True,0.1012,0.0391,True,50,,sat
+5,10,10,50.0,100,True,True,0.0505,0.0391,True,50,,sat
+5,10,10,50.0,100,True,False,213.2208,4.9622,True,50,,sat
+5,10,10,50.0,100,True,False,516.2931,9.9492,True,50,,sat
+5,10,10,50.0,100,True,False,247.3041,4.9146,True,50,,sat
+5,10,10,50.0,100,True,False,133.3283,2.9685,True,50,,sat
+5,10,10,50.0,100,True,False,90.9249,2.0201,True,50,,sat
+5,10,10,50.0,100,True,False,110.6604,2.3228,True,50,,sat
+5,10,10,50.0,100,True,False,172.4160,3.8626,True,50,,sat
+5,10,10,50.0,100,True,False,91.4718,2.1280,True,50,,sat
+5,10,10,50.0,100,True,False,85.3510,1.7676,True,50,,sat
+5,10,10,50.0,100,True,False,278.8247,6.0616,True,50,,sat
+5,10,10,50.0,100,False,True,0.1507,0.0396,True,50,,sat
+5,10,10,50.0,100,False,True,0.1007,0.0396,True,50,,sat
+5,10,10,50.0,100,False,True,0.0508,0.0396,True,50,,sat
+5,10,10,50.0,100,False,True,0.6014,0.0396,True,50,,sat
+5,10,10,50.0,100,False,True,3.9556,0.0396,True,50,,sat
+5,10,10,50.0,100,False,True,0.0508,0.0396,True,50,,sat
+5,10,10,50.0,100,False,True,3.5051,0.0396,True,50,,sat
+5,10,10,50.0,100,False,True,5.0579,0.0396,True,50,,sat
+5,10,10,50.0,100,False,True,11.0647,0.0396,True,50,,sat
+5,10,10,50.0,100,False,True,0.0506,0.0396,True,50,,sat
+5,10,10,50.0,100,False,False,,0.0396,False,50,timeout after 600s,
+5,10,10,50.0,100,False,False,,0.0396,False,50,timeout after 600s,
+5,10,10,50.0,100,False,False,,0.0396,False,50,timeout after 600s,
+5,10,10,50.0,100,False,False,,0.0396,False,50,timeout after 600s,
+5,10,10,50.0,100,False,False,,0.0396,False,50,timeout after 600s,
+5,10,10,50.0,100,False,False,,0.0396,False,50,timeout after 600s,
+5,10,10,50.0,100,False,False,,0.0396,False,50,timeout after 600s,
+5,10,10,50.0,100,False,False,,0.0396,False,50,timeout after 600s,
+5,10,10,50.0,100,False,False,,0.0396,False,50,timeout after 600s,
+5,10,10,50.0,100,False,False,,0.0396,False,50,timeout after 600s,

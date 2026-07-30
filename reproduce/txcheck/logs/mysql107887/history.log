@@ -1,0 +1,45 @@
+[
+  {
+    "obs": [
+      {
+        "op": "insert",
+        "stmt": "insert into t_cqieb values (141, 210000, 41.72, 56, 76, null, 32.6, null, 11, 12, 74), (141, 211000, 41.73, 87, 84, null, 11.2, 79.63, null, 58, 4), (141, 212000, 41.73, 87, 84, null, 11.2, 79.63, null, 58, 4), (141, 213000, null, null, null, null, null, null, null, null, null);",
+        "query_result": []
+      }
+    ],
+    "success": false,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "update t_cqieb set wkey = 116 where t_cqieb.c_rejdnc not in ( select subq_0.c0 as c0 from (select ref_8.c_myvn4d as c0 from t_b9lvzc as ref_8 where ref_8.c_lszpl < ref_8.c_t41kdd) as subq_0 where subq_0.c0 < ( select ref_9.c_1xf8oc as c0 from (t_b9lvzc as ref_9 left outer join t_b9lvzc as ref_10 on (ref_9.c_t41kdd = ref_10.wkey )) where ref_9.c_t41kdd <> ref_10.pkey) order by c0 asc);",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "select * from t_cqieb where wkey = 116;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 0
+  },
+  {
+    "obs": [
+      {
+        "op": "update",
+        "stmt": "update t_cqieb set wkey = 116 where t_cqieb.c_rejdnc not in ( select subq_0.c0 as c0 from (select ref_8.c_myvn4d as c0 from t_b9lvzc as ref_8 where ref_8.c_lszpl < ref_8.c_t41kdd) as subq_0 where subq_0.c0 < ( select ref_9.c_1xf8oc as c0 from (t_b9lvzc as ref_9 left outer join t_b9lvzc as ref_10 on (ref_9.c_t41kdd = ref_10.wkey )) where ref_9.c_t41kdd <> ref_10.pkey) order by c0 asc);",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "select * from t_cqieb where wkey = 116;",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 0
+  }
+]

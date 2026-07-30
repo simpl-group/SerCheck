@@ -1,0 +1,70 @@
+[
+  {
+    "obs": [
+      {
+        "op": "select",
+        "stmt": "SELECT * FROM t;",
+        "query_result": [
+          {
+            "c1": 0,
+            "c2": 0
+          },
+          {
+            "c1": 1,
+            "c2": 1
+          }
+        ]
+      },
+      {
+        "op": "select",
+        "stmt": "SELECT * FROM t;",
+        "query_result": [
+          {
+            "c1": 0,
+            "c2": 0
+          },
+          {
+            "c1": 1,
+            "c2": 1
+          }
+        ]
+      },
+      {
+        "op": "update",
+        "stmt": "UPDATE t SET c1 = 10;",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "SELECT * FROM t;",
+        "query_result": [
+          {
+            "c1": 10,
+            "c2": 0
+          },
+          {
+            "c1": 10,
+            "c2": 1
+          },
+          {
+            "c1": 10,
+            "c2": 2
+          }
+        ]
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "insert",
+        "stmt": "INSERT INTO t(c1 , c2) VALUES (11 , 2);",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 2
+  }
+]

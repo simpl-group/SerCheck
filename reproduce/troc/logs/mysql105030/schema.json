@@ -1,0 +1,17 @@
+{
+  "t": {
+    "columns": [
+      {
+        "name": "c1",
+        "type": "Int"
+      },
+      {
+        "name": "c2",
+        "type": "Int"
+      }
+    ],
+    "row_id_columns": [
+      "c2"
+    ]
+  }
+}

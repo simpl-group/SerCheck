@@ -1,0 +1,73 @@
+[
+  {
+    "obs": [
+      {
+        "op": "insert",
+        "stmt": "insert into t_4rbssc (wkey, pkey, c_qrgwb, c_8u7ipc, c_mqgwfb, c_7j_zjb) values (225, 489000, null, 11.49, 89, 63);",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  },
+  {
+    "obs": [
+      {
+        "op": "select",
+        "stmt": "select * from t_4rbssc where t_4rbssc.wkey = 4 and t_4rbssc.c_sbxs3c not in ( select count(ref_0.c_baxlp) over (partition by ref_0.c_lba4ac order by ref_0.c_baxlp) as c0 from t__w2gab as ref_0);",
+        "query_result": [
+          {
+            "wkey": 4,
+            "pkey": 34000,
+            "c_umaal": "4bquu",
+            "c_qrgwb": "entwob",
+            "c_wzm9wc": 87,
+            "c_8u7ipc": 84.64,
+            "c_mqgwfb": 93,
+            "c_sbxs3c": 5,
+            "c_kkizw": "glalkc",
+            "c_7j_zjb": 47
+          },
+          {
+            "wkey": 4,
+            "pkey": 36000,
+            "c_umaal": "_wacsb",
+            "c_qrgwb": "3_7us",
+            "c_wzm9wc": 100,
+            "c_8u7ipc": 91.97,
+            "c_mqgwfb": 77,
+            "c_sbxs3c": 51,
+            "c_kkizw": "mf8txb",
+            "c_7j_zjb": 79
+          },
+          {
+            "wkey": 4,
+            "pkey": 37000,
+            "c_umaal": "obkbfb",
+            "c_qrgwb": "ku0pmd",
+            "c_wzm9wc": 74,
+            "c_8u7ipc": 97.73,
+            "c_mqgwfb": 47,
+            "c_sbxs3c": 41,
+            "c_kkizw": null,
+            "c_7j_zjb": 19
+          },
+          {
+            "wkey": 4,
+            "pkey": 38000,
+            "c_umaal": "yzdmqb",
+            "c_qrgwb": "sfxi_c",
+            "c_wzm9wc": 66,
+            "c_8u7ipc": 22.93,
+            "c_mqgwfb": 79,
+            "c_sbxs3c": 96,
+            "c_kkizw": "xjkqb",
+            "c_7j_zjb": 56
+          }
+        ]
+      }
+    ],
+    "success": true,
+    "session_id": 0
+  }
+]

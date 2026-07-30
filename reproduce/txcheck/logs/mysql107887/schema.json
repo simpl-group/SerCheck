@@ -1,0 +1,131 @@
+{
+  "t_b0ohxc": {
+    "columns": [
+      {
+        "name": "wkey",
+        "type": "Int"
+      },
+      {
+        "name": "pkey",
+        "type": "Int"
+      },
+      {
+        "name": "c_mkslo",
+        "type": "Float"
+      },
+      {
+        "name": "c_amzxlc",
+        "type": "String"
+      },
+      {
+        "name": "c_etye8",
+        "type": "String"
+      },
+      {
+        "name": "c_npcctc",
+        "type": "Int"
+      },
+      {
+        "name": "c_rrzxyc",
+        "type": "Float"
+      },
+      {
+        "name": "c_7zch8",
+        "type": "String"
+      }
+    ],
+    "row_id_columns": [
+      "pkey"
+    ]
+  },
+  "t_b9lvzc": {
+    "columns": [
+      {
+        "name": "wkey",
+        "type": "Int"
+      },
+      {
+        "name": "pkey",
+        "type": "Int"
+      },
+      {
+        "name": "c_ujt1ud",
+        "type": "String"
+      },
+      {
+        "name": "c_l_b6hd",
+        "type": "String"
+      },
+      {
+        "name": "c_lszpl",
+        "type": "Int"
+      },
+      {
+        "name": "c_1xf8oc",
+        "type": "Float"
+      },
+      {
+        "name": "c_t41kdd",
+        "type": "Int"
+      },
+      {
+        "name": "c_myvn4d",
+        "type": "Float"
+      }
+    ],
+    "row_id_columns": [
+      "pkey"
+    ]
+  },
+  "t_cqieb": {
+    "columns": [
+      {
+        "name": "wkey",
+        "type": "Int"
+      },
+      {
+        "name": "pkey",
+        "type": "Int"
+      },
+      {
+        "name": "c_jyr9r",
+        "type": "Float"
+      },
+      {
+        "name": "c_abru9d",
+        "type": "Int"
+      },
+      {
+        "name": "c_ljfbec",
+        "type": "Int"
+      },
+      {
+        "name": "c_u91c6b",
+        "type": "Int"
+      },
+      {
+        "name": "c_8ylmeb",
+        "type": "Float"
+      },
+      {
+        "name": "c_rejdnc",
+        "type": "Float"
+      },
+      {
+        "name": "c_zyinj",
+        "type": "Float"
+      },
+      {
+        "name": "c_llfuod",
+        "type": "Int"
+      },
+      {
+        "name": "c_lda_vb",
+        "type": "Int"
+      }
+    ],
+    "row_id_columns": [
+      "pkey"
+    ]
+  }
+}

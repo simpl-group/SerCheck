@@ -1,0 +1,70 @@
+[
+  {
+    "obs": [
+      {
+        "op": "insert",
+        "stmt": "insert into t (id, a, b) values (3, 10, 2);",
+        "query_result": []
+      }
+    ],
+    "success": true,
+    "session_id": 2
+  },
+  {
+    "obs": [
+      {
+        "op": "select",
+        "stmt": "select a, b from t;",
+        "query_result": [
+          {
+            "a": 0,
+            "b": 0
+          },
+          {
+            "a": 1,
+            "b": 1
+          }
+        ]
+      },
+      {
+        "op": "select",
+        "stmt": "select a, b from t;",
+        "query_result": [
+          {
+            "a": 0,
+            "b": 0
+          },
+          {
+            "a": 1,
+            "b": 1
+          }
+        ]
+      },
+      {
+        "op": "update",
+        "stmt": "update t set a = 10 where true;",
+        "query_result": []
+      },
+      {
+        "op": "select",
+        "stmt": "select a, b from t;",
+        "query_result": [
+          {
+            "a": 10,
+            "b": 0
+          },
+          {
+            "a": 10,
+            "b": 1
+          },
+          {
+            "a": 10,
+            "b": 2
+          }
+        ]
+      }
+    ],
+    "success": true,
+    "session_id": 1
+  }
+]
